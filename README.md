@@ -9,6 +9,8 @@ framework-free and owns no UI, storage, relay selection, or long-lived identity
 material. Transport is delegated to
 [`@forgesworn/roost-kit`](https://github.com/forgesworn/roost-kit).
 
+**Needs:** Node.js 24+ (ESM only). Nostr keys and relays, supplied by the caller through roost-kit; the library does no network I/O itself. No money, no account.
+
 ## Install
 
 ```bash
